@@ -1,0 +1,63 @@
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  color: white;
+  padding: 15px 20px;
+  transition: background-color 0.3s ease;
+  z-index: 1000;
+}
+
+.nav-home {
+  background-color: #87baee;
+}
+
+.nav-about {
+  background-color: #4774a1;
+}
+
+.nav-services {
+  background-color: #285d93;
+}
+
+.nav-contact {
+  background-color: #034a91;
+}
+
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+.nav-menu li {
+  margin: 0 20px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: rgb(7, 0, 0);
+  font-weight: 700;
+  font-size: 18px;
+  transition: color 0.3s ease, font-weight 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+section {
+  height: 100vh;
+  padding: 80px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+#home { background: #f9f9f9; }
+#about { background: #e2e2e2; }
+#services { background: #ccc; }
+#contact { background: #aaa; }
